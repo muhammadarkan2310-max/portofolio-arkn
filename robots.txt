@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Ganti URL di bawah setelah website sudah di-deploy ke domain asli kamu
+Sitemap: https://USERNAME.github.io/portofolio-arkn/sitemap.xml
